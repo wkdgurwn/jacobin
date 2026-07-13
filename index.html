@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Société des Amis de la Constitution — Séante aux Jacobins</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cachet de cire (tampon d'ouverture) -->
+<div class="seal-overlay" id="sealOverlay" aria-hidden="true">
+  <svg viewBox="0 0 200 200" class="seal-svg">
+    <circle cx="100" cy="100" r="92" class="seal-ring"/>
+    <circle cx="100" cy="100" r="78" class="seal-ring-inner"/>
+    <text class="seal-text-top" text-anchor="middle">
+      <textPath href="#seal-arc-top" startOffset="50%">SOCIÉTÉ DES AMIS DE LA CONSTITUTION</textPath>
+    </text>
+    <path id="seal-arc-top" d="M 30,100 A 70,70 0 1,1 170,100" fill="none"/>
+    <!-- bonnet phrygien stylisé -->
+    <path class="seal-cap" d="M100,55 C78,55 62,72 62,95 L138,95 C138,72 122,55 100,55 Z M62,95 L62,105 L138,105 L138,95 Z M100,50 C102,42 112,36 118,40 C112,44 108,50 108,56"/>
+    <path class="seal-fasces" d="M70,110 L70,150 M78,108 L78,150 M86,106 L86,150 M94,105 L94,150 M100,104 L100,150 M106,105 L106,150 M114,106 L114,150 M122,108 L122,150 M130,110 L130,150" />
+    <line x1="60" y1="150" x2="140" y2="150" class="seal-fasces-band"/>
+    <text x="100" y="178" text-anchor="middle" class="seal-year">MDCCXCI</text>
+  </svg>
+  <p class="seal-caption">Séance ouverte</p>
+</div>
+
+<!-- Bandeau tricolore fixe -->
+<div class="cocarde-bar" aria-hidden="true"></div>
+
+<header class="masthead">
+  <div class="masthead-rule"></div>
+  <div class="masthead-inner">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Ouvrir le menu</span>
+    </button>
+    <div class="masthead-title">
+      <p class="eyebrow">Fondée en 1789 par les députés bretons — Ancien couvent des Jacobins, rue Saint-Honoré</p>
+      <h1>Société des Amis<br>de la Constitution</h1>
+      <p class="masthead-sub">dite « Club des Jacobins » — Correspondance affiliée dans tout le royaume</p>
+    </div>
+    <nav class="primary-nav" id="primaryNav">
+      <a href="#manifeste">Principes</a>
+      <a href="#motions">Motions du jour</a>
+      <a href="#bureau">Le Bureau</a>
+      <a href="#correspondance">Sociétés affiliées</a>
+      <a href="#bulletin">Bulletin</a>
+      <a href="#adhesion" class="nav-cta">Prêter le serment</a>
+    </nav>
+  </div>
+  <div class="masthead-rule masthead-rule--thin"></div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="dateline" id="dateline">Ce jour, séance ordinaire — Paris</p>
+      <h2 class="hero-headline">Veiller sur la Constitution.<br>Éclairer le peuple. <em>Dénoncer</em> ses ennemis.</h2>
+      <p class="hero-lede">La Société se réunit chaque soir dans l'ancienne bibliothèque des Jacobins pour délibérer, correspondre avec ses six cents sociétés affiliées, et faire imprimer ses résolutions à l'usage de tous les citoyens actifs du royaume.</p>
+      <div class="hero-actions">
+        <a href="#adhesion" class="btn btn-primary">Demander son admission</a>
+        <a href="#motions" class="btn btn-ghost">Lire les motions du jour</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="wax-tag">Registre public</div>
+      <ul class="stat-list">
+        <li><span class="stat-figure" data-count="1200">0</span><span class="stat-label">membres inscrits à Paris</span></li>
+        <li><span class="stat-figure" data-count="600">0</span><span class="stat-label">sociétés correspondantes affiliées</span></li>
+        <li><span class="stat-figure" data-count="153">0</span><span class="stat-label">séances tenues cette année</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MANIFESTE -->
+  <section class="manifesto" id="manifeste">
+    <div class="section-head">
+      <p class="eyebrow">Article premier du règlement</p>
+      <h2>Nos principes</h2>
+    </div>
+    <div class="manifesto-grid">
+      <article class="manifesto-card">
+        <span class="manifesto-mark">I</span>
+        <h3>Surveiller</h3>
+        <p>Examiner les décrets de l'Assemblée avant leur adoption, en discuter librement, et alerter le public sur toute manœuvre contraire à l'intérêt commun.</p>
+      </article>
+      <article class="manifesto-card">
+        <span class="manifesto-mark">II</span>
+        <h3>Correspondre</h3>
+        <p>Entretenir un courrier régulier avec les sociétés populaires des départements afin d'unifier l'opinion patriote et de propager les mêmes principes du Finistère aux Alpes.</p>
+      </article>
+      <article class="manifesto-card">
+        <span class="manifesto-mark">III</span>
+        <h3>Instruire</h3>
+        <p>Faire imprimer et diffuser à bas prix les procès-verbaux, discours et adresses, afin que tout citoyen puisse juger par lui-même des affaires publiques.</p>
+      </article>
+      <article class="manifesto-card">
+        <span class="manifesto-mark">IV</span>
+        <h3>Dénoncer</h3>
+        <p>Signaler à la tribune tout abus d'autorité, toute conspiration contre la nation, et soumettre ces dénonciations au jugement de l'assemblée des membres.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- MOTIONS DU JOUR -->
+  <section class="motions" id="motions">
+    <div class="section-head">
+      <p class="eyebrow">Feuille affichée ce soir dans la salle</p>
+      <h2>Motions à l'ordre du jour</h2>
+      <p class="section-lede">Chaque motion admise en séance est mise aux voix. Les membres présents peuvent s'inscrire pour ou contre avant l'appel nominal.</p>
+    </div>
+
+    <div class="motion-tabs" role="tablist">
+      <button class="motion-tab is-active" role="tab" data-target="en-cours">En délibération</button>
+      <button class="motion-tab" role="tab" data-target="adoptees">Adoptées</button>
+      <button class="motion-tab" role="tab" data-target="archives">Archives du mois</button>
+    </div>
+
+    <div class="motion-panel is-active" id="en-cours" role="tabpanel">
+      <article class="motion-card">
+        <div class="motion-meta"><span class="motion-tag motion-tag--live">En délibération</span><span>Proposée par la section des Postes</span></div>
+        <h3>Adresse aux sociétés affiliées sur la taxation des grains</h3>
+        <p>Motion tendant à rédiger une adresse circulaire invitant les sociétés des départements à surveiller les accapareurs de blé et à en informer les municipalités.</p>
+        <div class="motion-vote">
+          <button class="vote-btn" data-vote="pour">Je vote pour <span class="vote-count" data-count="0">0</span></button>
+          <button class="vote-btn" data-vote="contre">Je vote contre <span class="vote-count" data-count="0">0</span></button>
+        </div>
+      </article>
+      <article class="motion-card">
+        <div class="motion-meta"><span class="motion-tag motion-tag--live">En délibération</span><span>Proposée par un membre correspondant</span></div>
+        <h3>Établissement d'un comité de correspondance permanent</h3>
+        <p>Il est proposé de charger huit membres de répondre sous huitaine à toute société affiliée qui adresserait une demande d'éclaircissement à la Société-mère.</p>
+        <div class="motion-vote">
+          <button class="vote-btn" data-vote="pour">Je vote pour <span class="vote-count" data-count="0">0</span></button>
+          <button class="vote-btn" data-vote="contre">Je vote contre <span class="vote-count" data-count="0">0</span></button>
+        </div>
+      </article>
+    </div>
+
+    <div class="motion-panel" id="adoptees" role="tabpanel">
+      <ul class="archive-list">
+        <li><span class="archive-date">3 juillet</span> Impression de 3 000 exemplaires du dernier discours sur l'instruction publique.</li>
+        <li><span class="archive-date">28 juin</span> Ouverture d'une souscription pour les familles des volontaires partis aux frontières.</li>
+        <li><span class="archive-date">21 juin</span> Adresse de félicitations à la société de Marseille pour son civisme.</li>
+      </ul>
+    </div>
+
+    <div class="motion-panel" id="archives" role="tabpanel">
+      <ul class="archive-list">
+        <li><span class="archive-date">14 juin</span> Débat sur l'admission des citoyens non imposés — renvoyé au comité de règlement.</li>
+        <li><span class="archive-date">9 juin</span> Lecture de la correspondance de la société de Rennes.</li>
+        <li><span class="archive-date">2 juin</span> Proposition d'un almanach patriote pour l'année prochaine — adoptée.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BUREAU -->
+  <section class="bureau" id="bureau">
+    <div class="section-head">
+      <p class="eyebrow">Renouvelé chaque mois par scrutin</p>
+      <h2>Le Bureau de la Société</h2>
+      <p class="section-lede">Conformément au règlement, les charges sont électives et de courte durée, afin qu'aucun membre ne s'approprie l'autorité de l'assemblée.</p>
+    </div>
+    <div class="bureau-grid">
+      <div class="bureau-card">
+        <p class="bureau-role">Président</p>
+        <p class="bureau-term">Élu pour un mois, non rééligible immédiatement</p>
+        <p class="bureau-desc">Dirige les débats, accorde la parole selon l'ordre d'inscription, et proclame le résultat des votes.</p>
+      </div>
+      <div class="bureau-card">
+        <p class="bureau-role">Quatre Secrétaires</p>
+        <p class="bureau-term">Élus pour trois mois</p>
+        <p class="bureau-desc">Rédigent le procès-verbal, tiennent le registre de correspondance et préparent le bulletin imprimé.</p>
+      </div>
+      <div class="bureau-card">
+        <p class="bureau-role">Comité de Correspondance</p>
+        <p class="bureau-term">Douze membres, renouvelés par tiers</p>
+        <p class="bureau-desc">Répond aux sociétés affiliées, examine les demandes d'affiliation et instruit les dénonciations reçues par courrier.</p>
+      </div>
+      <div class="bureau-card">
+        <p class="bureau-role">Comité d'Admission</p>
+        <p class="bureau-term">Six membres, élus pour six mois</p>
+        <p class="bureau-desc">Examine la moralité et le civisme des candidats avant leur présentation à l'assemblée.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORRESPONDANCE / RESEAU -->
+  <section class="correspondance" id="correspondance">
+    <div class="section-head">
+      <p class="eyebrow">Extrait du registre de correspondance</p>
+      <h2>Sociétés affiliées</h2>
+      <p class="section-lede">Trouvez la société populaire la plus proche de chez vous pour y assister ou y demander votre affiliation.</p>
+    </div>
+    <div class="correspondance-search">
+      <input type="text" id="citySearch" placeholder="Rechercher une ville ou un département…" autocomplete="off">
+    </div>
+    <div class="society-grid" id="societyGrid">
+      <!-- injecté par script.js -->
+    </div>
+  </section>
+
+  <!-- BULLETIN -->
+  <section class="bulletin" id="bulletin">
+    <div class="section-head">
+      <p class="eyebrow">Imprimé et distribué aux sociétés affiliées</p>
+      <h2>Journal de la Société</h2>
+    </div>
+    <div class="bulletin-grid">
+      <article class="bulletin-card bulletin-card--feature">
+        <p class="bulletin-date">Numéro de ce mois</p>
+        <h3>Sur la nécessité de l'instruction civique dans les campagnes</h3>
+        <p>Un compte-rendu du débat tenu en séance sur l'établissement d'écoles patriotiques dans les paroisses rurales, et les moyens d'y envoyer des orateurs itinérants.</p>
+        <a href="#" class="bulletin-link">Lire le compte-rendu complet →</a>
+      </article>
+      <article class="bulletin-card">
+        <p class="bulletin-date">Correspondance</p>
+        <h3>Réponse à la société de Lyon</h3>
+        <p>Le comité a transmis ses observations sur l'organisation des gardes nationales dans les villes de commerce.</p>
+      </article>
+      <article class="bulletin-card">
+        <p class="bulletin-date">Avis</p>
+        <h3>Souscription pour l'imprimerie</h3>
+        <p>Un appel est ouvert aux membres pour financer l'acquisition d'une seconde presse, la première ne suffisant plus au tirage du bulletin.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ADHESION -->
+  <section class="adhesion" id="adhesion">
+    <div class="adhesion-panel">
+      <div class="section-head">
+        <p class="eyebrow">Registre d'admission</p>
+        <h2>Prêter le serment civique</h2>
+        <p class="section-lede">Tout citoyen actif peut demander son admission. Sa candidature sera examinée par le comité d'admission puis soumise au scrutin de l'assemblée.</p>
+      </div>
+      <form id="adhesionForm" class="adhesion-form" novalidate>
+        <div class="form-row">
+          <label for="nom">Nom et prénom</label>
+          <input type="text" id="nom" name="nom" required>
+        </div>
+        <div class="form-row">
+          <label for="section">Section ou société de résidence</label>
+          <input type="text" id="section" name="section" placeholder="ex. Section des Piques" required>
+        </div>
+        <div class="form-row">
+          <label for="parrain">Membre parrain (facultatif)</label>
+          <input type="text" id="parrain" name="parrain">
+        </div>
+        <div class="form-row form-row--full">
+          <label for="motivation">Motifs de votre demande</label>
+          <textarea id="motivation" name="motivation" rows="4" required></textarea>
+        </div>
+        <label class="form-check">
+          <input type="checkbox" id="serment" required>
+          Je jure fidélité à la Nation, à la Loi et à la Constitution, et de dénoncer sans crainte tout ce qui leur serait contraire.
+        </label>
+        <button type="submit" class="btn btn-primary">Soumettre au comité d'admission</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-rule"></div>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-title">Société des Amis de la Constitution</p>
+      <p>Ancien couvent des Jacobins<br>Rue Saint-Honoré, Paris</p>
+    </div>
+    <div>
+      <p class="footer-title">Séances</p>
+      <p>Tous les soirs, à l'exception des jours de fête décadaire.<br>Entrée aux tribunes libre pour le public.</p>
+    </div>
+    <div>
+      <p class="footer-title">Correspondance</p>
+      <p>Adressez vos plis au Comité de Correspondance, franc de port pour les sociétés affiliées.</p>
+    </div>
+  </div>
+  <p class="footer-note">Site fictif à visée pédagogique — reconstitution imaginaire du Club des Jacobins à des fins historiques et éducatives.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
